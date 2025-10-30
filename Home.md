@@ -15,13 +15,15 @@
 
 ## 🎓 Education History
 
-| Degree | Institution | Focus/Title |
-| :--- | :--- | :--- |
-| **Bachelor of Science (Information Technology) (Hons.)** | Universiti Utara Malaysia | |
-| **Sijil Tinggi Pelajaran Malaysia** | Sekolah Menengah Kebangsaan Derma | |
+| Education | Institution
+| :--- | :--- |
+| **Bachelor of Science (Information Technology) (Hons.)** | Universiti Utara Malaysia | 
+| **Sijil Tinggi Pelajaran Malaysia** | Sekolah Menengah Kebangsaan Derma | 
 
 
-## 🏅 Professional Certifications
+## 🏅 Certifications
 
 * Gemini Certified Educator
 * Gemini Certified Student
+* AI For MY Future
+* AI Module Invention Course
